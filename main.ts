@@ -1,8 +1,8 @@
 // My Secret Logbook — batch73 entry (v8)
 // Writes the pre-tested winning diary line to /output/entry.txt.
 // The line won the two-stage pre-test against the real winner baseline:
-// a small confession with a concrete detail (3 a.m., mid-sentence) and a
-// reversal punchline the reader gets at once.
+// a small confession built on one concrete detail (3 a.m., mid-sentence)
+// with a reversal punchline that lands at once.
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const LINE =
